@@ -1,16 +1,17 @@
-## Hi there 👋
+## 👋 Hi, I'm Vemula Sandhya
 
-<!--
-**Sandhya-GEN-AI/Sandhya-GEN-AI** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🚀 Aspiring Generative AI Engineer  
+💡 Passionate about LLMs, RAG systems, and real-world AI applications  
 
-Here are some ideas to get you started:
+### 🔧 Skills
+- Python, NumPy, Pandas
+- Machine Learning
+- NLP & Transformers
+- Large Language Models (LLMs)
+- LangChain & OpenAI
+- RAG (Retrieval-Augmented Generation)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🎯 Goal
+To build production-ready Generative AI systems and secure a GenAI role.
+
+📌 This GitHub documents my learning and projects.
