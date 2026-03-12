@@ -1,4 +1,4 @@
-# Hi 👋 I'm Sandhya Reddy
+# Hi 👋 I'm Sandhya
 
 🚀 Generative AI Engineer | LLM Applications | RAG | AI Agents
 
@@ -63,6 +63,6 @@ LLMs, Prompt Engineering
 
 ## 📫 Contact
 
-LinkedIn: (your linkedin)
+LinkedIn: https://www.linkedin.com/in/sandhya-reddy-vemula/
 
-Email: (your email)
+Email: vemula.sandhya51@gmail.com
