@@ -1,17 +1,68 @@
-## 👋 Hi, I'm Vemula Sandhya
+# Hi 👋 I'm Sandhya Reddy
 
-🚀 Aspiring Generative AI Engineer  
-💡 Passionate about LLMs, RAG systems, and real-world AI applications  
+🚀 Generative AI Engineer | LLM Applications | RAG | AI Agents
 
-### 🔧 Skills
-- Python, NumPy, Pandas
-- Machine Learning
-- NLP & Transformers
-- Large Language Models (LLMs)
-- LangChain & OpenAI
-- RAG (Retrieval-Augmented Generation)
+I build AI-powered applications using Large Language Models and modern AI frameworks.
 
-### 🎯 Goal
-To build production-ready Generative AI systems and secure a GenAI role.
+---
 
-📌 This GitHub documents my learning and projects.
+## 🧠 Skills
+
+- Python
+- LLMs
+- Prompt Engineering
+- RAG Systems
+- AI Agents
+
+---
+
+## ⚙️ Tools & Frameworks
+
+- LangChain
+- Hugging Face Transformers
+- FAISS Vector Database
+- Groq API
+- OpenAI API
+- Streamlit
+
+---
+
+## 🚀 Featured Projects
+
+### 📄 RAG Document Chatbot
+Upload PDF → Ask questions about documents.
+
+Tech:
+LangChain, FAISS, Streamlit
+
+---
+
+### 🤖 GenAI Chatbot
+Conversational AI chatbot with memory.
+
+Tech:
+LangChain, Llama3, Groq API
+
+---
+
+### 📚 AI Story Generator
+Generates moral stories for kids.
+
+Tech:
+Transformers, Python
+
+---
+
+### ✍️ AI LinkedIn Post Generator
+Generate professional LinkedIn posts using AI.
+
+Tech:
+LLMs, Prompt Engineering
+
+---
+
+## 📫 Contact
+
+LinkedIn: (your linkedin)
+
+Email: (your email)
